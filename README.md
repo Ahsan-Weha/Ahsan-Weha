@@ -14,9 +14,9 @@ I like building things end to end: train a model, then give it an API and an int
 - **Qanoon Asaan**: Pakistani laws and basic rights explained in English, Roman Urdu and Urdu.
 
 ### 🧰 Stack
-**AI & Vision:** Python · PyTorch · YOLO · OpenCV · OpenVINO · scikit-learn
-**Web:** React · Next.js · Node.js · Express · FastAPI · Tailwind CSS
-**Data & Tools:** TypeScript · MongoDB · SQL · Git · Linux
+- **AI & Vision:** Python · PyTorch · YOLO · OpenCV · OpenVINO · scikit-learn
+- **Web:** React · Next.js · Node.js · Express · FastAPI · Tailwind CSS
+- **Data & Tools:** TypeScript · MongoDB · SQL · Git · Linux
 
 ### 📫 Reach me
 [LinkedIn](https://www.linkedin.com/in/ahsanweha/) · ahsanweha05@gmail.com
