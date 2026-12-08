@@ -21,7 +21,7 @@ Final-year Computer Science student at **FAST-NUCES**, graduating 2027. I train 
 
 An AI system that turns the CCTV cameras already in an exam hall into a second pair of eyes for the invigilator. It catches phones in real time without mistaking them for calculators, and is growing into full student monitoring: where students look, what their hands do, and which seat an alert belongs to.
 
-`YOLO26` `PyTorch` `OpenVINO` `FastAPI` `React` · [Read the case study ↗](https://ahsanweha.site/work/ai-exam-proctoring)
+`YOLO26` `PyTorch` `OpenVINO` `FastAPI` `React` · [Project page](https://github.com/Ahsan-Weha/ai-exam-proctoring) · [Read the case study ↗](https://ahsanweha.site/work/ai-exam-proctoring)
 
 <br>
 
