@@ -69,7 +69,7 @@ An AI system that turns the CCTV cameras already in an exam hall into a second p
 
 ## ✦ Experience
 
-| | |
+| Role | When |
 |---|---|
 | **Freelance Full-Stack Developer** · Self-employed | 2023 – now |
 | **Web Development Intern** · R&D Center, College of EME, NUST | Jul – Aug 2024 |
