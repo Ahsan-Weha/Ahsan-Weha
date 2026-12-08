@@ -9,7 +9,7 @@ I like building things end to end: train a model, then give it an API and an int
 
 ### 🛠️ Selected work
 - **[ToolNest](https://github.com/Ahsan-Weha/ToolNest)**: 79 PDF, image and code tools that run entirely in the browser. [Live ↗](https://toolnest-nine-omega.vercel.app)
-- **Type or Die**: a typing survival game on a custom Canvas engine. [Play ↗](https://type-or-die-beige.vercel.app)
+- **[Type or Die](https://github.com/Ahsan-Weha/type-or-die)**: a typing survival game on a custom Canvas engine. [Play ↗](https://type-or-die-beige.vercel.app)
 - **Elanor**: the online store a hair-care brand runs on (client work). [elanor.site ↗](https://elanor.site)
 - **Qanoon Asaan**: Pakistani laws and basic rights explained in English, Roman Urdu and Urdu.
 
